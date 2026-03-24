@@ -1,0 +1,40 @@
+/* ===========================
+   Reset & Variables globales
+   =========================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --rosa: #e11d48;
+  --coral: #fb7185;
+  --violeta: #7c3aed;
+  --violeta-claro: #a78bfa;
+  --fondo: #1e1b2e;
+  --fondo-card: #2a2640;
+  --fondo-input: #1a1728;
+  --texto: #f8fafc;
+  --texto-secundario: #94a3b8;
+  --borde: #3f3a5c;
+  --exito: #10b981;
+  --error: #ef4444;
+  --radio: 14px;
+  --transicion: 0.25s ease;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--fondo); }
+::-webkit-scrollbar-thumb { background: var(--borde); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--violeta); }

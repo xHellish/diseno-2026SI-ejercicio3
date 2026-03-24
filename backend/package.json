@@ -1,0 +1,19 @@
+{
+  "name": "amante-ideal-backend",
+  "version": "1.0.0",
+  "description": "Backend API para la aplicación Encuentra Tu Amante Ideal",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.0",
+    "mongoose": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
